@@ -22,8 +22,11 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/developer_gsi_keys.mk)
 PRODUCT_SHIPPING_API_LEVEL := 30
 
 # Call proprietary blob setup
+$(call inherit-product, vendor/revanced/products/revanced.mk)
 $(call inherit-product-if-exists, vendor/oplus/camera/camera.mk)
 $(call inherit-product-if-exists, packages/apps/PocketMode/pocket_mode.mk)
+# GameBar Performance Overlay
+#$(call inherit-product, packages/apps/GameBar/gamebar.mk)
 
 # Vendor Log Tag
 include $(DEVICE_PATH)/configs/props/logtag.mk

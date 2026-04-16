@@ -25,12 +25,28 @@ $(call inherit-product, device/oplus/op6893/device.mk)
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Device identifier. This must come after all inclusions.
+PRODUCT_VENDOR := Oplus
 PRODUCT_NAME := lineage_op6893
 PRODUCT_DEVICE := op6893
 PRODUCT_BRAND := Oplus
 PRODUCT_MODEL := op6893
 PRODUCT_MANUFACTURER := Oplus
 
+AXION_CAMERA_REAR_INFO := 64,8,2
+AXION_CAMERA_FRONT_INFO := 16
+
+AXION_MAINTAINER := zat
+AXION_PROCESSOR := Mediatek_Dimensity_1200
+
+TARGET_DOZE_TAP_PULSE_SUPPORTED ?= true
+TARGET_DOZE_DOUBLE_TAP_PULSE_SUPPORTED ?= true
+TARGET_DOZE_PICKUP_PULSE_SUPPORTED ?= true
+TARGET_DOZE_SIDE_FPS_PULSE_SUPPORTED ?= true
+
+
 # Build info
-PRODUCT_BUILD_PROP_OVERRIDES := BuildDesc=$(call normalize-path-list, "sys_mssi_64_cn_armv82-user-13-TP1A.220905.001-1677828988354-release-keys")
+PRODUCT_BUILD_PROP_OVERRIDES := \
+ DeviceName=oplus \
+ BuildFingerprint=sys_mssi_64_cn_armv82-user-13-TP1A.220905.001-1677828988354-release-keys
+
 PRODUCT_GMS_CLIENTID_BASE := android-oplus
